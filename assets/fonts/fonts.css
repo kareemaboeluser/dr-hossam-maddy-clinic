@@ -152,3 +152,6 @@
 }
 /* qa-typo */
 .h1.in{letter-spacing:normal!important}
+
+/* qa-mono */
+.hr{font-family:"IBM Plex Sans Arabic", system-ui, sans-serif!important}
